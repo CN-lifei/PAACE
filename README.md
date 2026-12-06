@@ -12,18 +12,12 @@ This is the official Implementation of PAACE: Underwater Image Color Correction 
 
 1. Clone the Repository on your local device.
 2. Open `main.m` in the MATLAB editor.
-3. Set `Image_dir` to the absolute path of the folder holding your images, for  
-   example `Image_dir = 'D:\dataset\underwater\raw';`.
+3. Set `Image_dir` to the absolute path of the folder holding your images, for example `Image_dir = 'D:\dataset\underwater\raw';`.
 4. Press **Run**, or type `main` in the Command Window.
 
-Alternatively, keep the default `Image_dir = 'input_images'` and create that  
-folder next to `main.m`. Relative paths are resolved against the folder that  
-contains `main.m`, not against the current working folder, so the script can  
-be started from anywhere.
+Alternatively, keep the default `Image_dir = 'input_images'` and create that folder next to `main.m`. Relative paths are resolved against the folder that contains `main.m`, not against the current working folder, so the script can be started from anywhere.
 
-Results are written to `<Image_dir>/PAACE_result` unless `result_dir` is set  
-to another folder. A console report shows per-image timing and a final  
-summary.
+Results are written to `<Image_dir>/PAACE_result` unless `result_dir` is set to another folder. A console report shows per-image timing and a final summary.
 
 ## Demo
 
@@ -31,8 +25,7 @@ Please run demo.m file and view the corresponding result in the test folder.
 
 ## Citation
 
-If you use this code, please cite the accompanying article describing the  
-PAACE method.
+If you use this code, please cite the accompanying article describing the PAACE method.
 
 ## Contact
 
